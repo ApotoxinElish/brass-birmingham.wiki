@@ -3,6 +3,7 @@
 **The game**
 
 - **[[Rulebooks]]**
+- **[[Maps]]**
 - **[[FAQ]]**
 
 **Fan Expansions**
