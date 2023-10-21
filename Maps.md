@@ -2,4 +2,4 @@
 
 ## Birmingham
 
-![birmingham](https://raw.githubusercontent.com/ApotoxinElish/brass-birmingham/main/Images/httpcloud3steamusercontentcomugc18166147348815629199F5FA9C9B243E6BAAAB37824BF504FC59063E525.png)
+![birmingham](https://github.com/ApotoxinElish/brass-birmingham/blob/main/Images/httpcloud3steamusercontentcomugc9878632574605461630BFF1C2775DDD6B13BEB74E4E7A86F36A3269BAB.jpg)
