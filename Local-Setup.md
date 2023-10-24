@@ -19,3 +19,5 @@ PORT=9000
 ### Secret ID
 
 ### Additional Instructions via Operating System
+
+- Chromebook
