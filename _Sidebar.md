@@ -10,4 +10,8 @@
 
 **Development**
 
+- **[[Databases]]**
+- **[[Development tips]]**
+- **[[Local Setup]]**
+
 **Other**
